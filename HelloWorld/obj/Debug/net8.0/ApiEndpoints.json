@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "HelloWorld.Controllers.HelloWorldController",
+    "Method": "Index",
+    "RelativePath": "api/HelloWorld",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
